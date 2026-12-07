@@ -1,0 +1,8 @@
+[package]
+name = "motn-translator-toolkit"
+version = "0.1.0"
+edition = "2021"
+description = "MotN Translator Toolkit: STR/TXT, KTEX/DDS and BMFont tools for game localization"
+
+[dependencies]
+native-windows-gui = "1.0.13"
